@@ -1,4 +1,4 @@
-# CSV Cleaner 🧹
+# LimpiaCSV 🧹
 
 App de escritorio local para limpiar y normalizar archivos CSV con problemas de encoding, separadores inconsistentes o nombres de columnas sucios.
 
